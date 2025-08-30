@@ -14,9 +14,14 @@ ans.addEventListener("mouseenter",function(){
     ans.style.left = x + "px";
    ans.style.top = y + "px";
    count=count+1;
-   if(count==5)
+   if(count>=5)
    {
     document.querySelector(".container").innerHTML='<img src="cry.jpg"/> <h2>kya itna bura hu mai maa </h2>';
     // alert(count)
    }
+})
+let a=document.getElementById("yes")
+a.addEventListener("click" , function(){
+    document.querySelector(".container").innerHTML='<h2>You just made my heart smile 💞<h2>';
+
 })
