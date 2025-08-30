@@ -1,0 +1,54 @@
+/* Reset default margin/padding and set full height */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #153677, #4e025f);
+    color: rgb(239, 234, 234);
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centered box */
+.container {
+    background: rgb(125, 125, 193);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 400px;
+    position: relative;
+}
+
+/* Yes button styling */
+#yes {
+    background: rgb(146, 146, 152);
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 80px;
+    margin: 10px;
+}
+
+/* No button can move anywhere on screen */
+#no {
+    background: rgb(146, 146, 152);
+    border-radius: 12px;
+    padding: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    width: 80px;
+    position: fixed;   /* ✅ button moves across entire viewport */
+    margin: 10px;
+}
+
+#yes:hover {
+    cursor: pointer;  
+    background: #45a049;
+}
+
+#no:hover {
+    cursor: pointer;
+    background: rgb(175, 70, 70);
+}
