@@ -16,7 +16,7 @@ ans.addEventListener("mouseenter",function(){
    count=count+1;
    if(count>=5)
    {
-    document.querySelector(".container").innerHTML='<img src="cry.jpg"/> <h2>kya itna bura hu mai maa </h2>';
+    document.querySelector(".container").innerHTML='<h2>kya itna bura hu mai maa 😞😔</h2>';
     // alert(count)
    }
 })

@@ -21,6 +21,12 @@ body {
     width: 400px;
     position: relative;
 }
+.buttons {
+    display: flex;
+    justify-content: center;   
+    gap: 20px;               
+    margin-top: 20px;         
+}
 
 /* Yes button styling */
 #yes {
@@ -39,7 +45,7 @@ body {
     padding: 5px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
     width: 80px;
-    position: fixed;   /* ✅ button moves across entire viewport */
+    /* position: fixed;   ✅ button moves across entire viewport */
     margin: 10px;
 }
 
